@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  background-color: beige;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #2c2c2c;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.dice-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.dice-wrap img {
+    width: 100px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #ff9800;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffa726;
+}
+
+.roll {
+    animation: rollDice 1s ease-in-out;
+}
+
+#rollBtn{
+    margin-top: 20px;
+}
+
+@keyframes rollDice {
+    0% { transform: rotate(0deg); }
+    50% { transform: rotate(360deg); }
+    100% { transform: rotate(720deg); }
+}
